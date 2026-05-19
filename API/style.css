@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* BODY */
+body {
+  background-color: #d4dcf4;
+  color: #352c5b;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+
+  padding-top: 60px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.box {
+  width: 350px;
+  min-height: 300px;
+  background-color: #faf5f5;
+  padding: 25px;
+  border-radius: 20px;
+  color: #0b0c44;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+  transition: transform 0.3s ease;
+}
+
+/* EFEITO */
+.box:hover {
+  transform: translateY(-5px);
+}
+
+/* TÍTULOS */
+h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+h4 {
+  margin-bottom: 10px;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #0b0c44;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+/* BOTÃO */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #0b0c44;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* HOVER BOTÃO */
+button:hover {
+  background-color: #7e7eec;
+}
+
+/* STATUS */
+#statusSistemaA {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* LOG */
+#logWebhook {
+  background-color: #e9edfa;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+
+  white-space: pre-wrap;
+}
